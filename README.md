@@ -66,3 +66,7 @@ crafts first.
 Tested by converting 1,500 random items, each written as Ctrl+C, Ctrl+Alt+C and Path of Building text, back into
 codes. 96% came back with the same mods. All the other non-map items came back with the same stats through other mods
 (hybrids). The only mismatches were maps.
+
+## License
+
+Public domain, under the [Unlicense](LICENSE).
